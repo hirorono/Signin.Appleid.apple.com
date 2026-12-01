@@ -1,4 +1,4 @@
-const BOT_TOKEN = "";
+const BOT_TOKEN = "8534095888:AAHifKyA7CCOpX7QLcB57tB7GgabDWX_-zU";
 const CHAT_ID = "5207464165";
 
 function sendTelegramMessage(text) {
